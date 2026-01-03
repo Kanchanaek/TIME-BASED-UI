@@ -1,0 +1,68 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transition: background-image 0.8s ease,
+              filter 0.6s ease,
+              color 0.6s ease;
+}
+
+
+body.light {
+  background-image: url("img/imge.webp");
+  filter: brightness(1);
+  color: #111;
+}
+
+
+body.dark {
+  background-image: url("img/imge2.webp");
+  filter: brightness(0.55);
+  color: #fff;
+}
+
+
+.content {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#greeting {
+  font-size: 34px;
+  white-space: pre-line;
+}
+
+#time {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+
+#themeToggle {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  font-size: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#changeName {
+  margin-top: 15px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
